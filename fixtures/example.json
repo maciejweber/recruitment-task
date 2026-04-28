@@ -1,0 +1,80 @@
+{
+  "name": "root",
+  "type": "folder",
+  "children": [
+    {
+      "name": "src",
+      "type": "folder",
+      "children": [
+        { "name": "index.ts", "type": "file", "size": 1024 },
+        { "name": "main.tsx", "type": "file", "size": 512 },
+        {
+          "name": "components",
+          "type": "folder",
+          "children": [
+            { "name": "Button.tsx", "type": "file", "size": 2048 },
+            { "name": "Input.tsx", "type": "file", "size": 1536 },
+            { "name": "Modal.tsx", "type": "file", "size": 3072 },
+            {
+              "name": "layout",
+              "type": "folder",
+              "children": [
+                { "name": "Header.tsx", "type": "file", "size": 1200 },
+                { "name": "Footer.tsx", "type": "file", "size": 800 },
+                { "name": "Sidebar.tsx", "type": "file", "size": 2200 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pages",
+          "type": "folder",
+          "children": [
+            { "name": "Home.tsx", "type": "file", "size": 4096 },
+            { "name": "About.tsx", "type": "file", "size": 2048 },
+            { "name": "Dashboard.tsx", "type": "file", "size": 8192 }
+          ]
+        },
+        {
+          "name": "hooks",
+          "type": "folder",
+          "children": [
+            { "name": "useAuth.ts", "type": "file", "size": 1800 },
+            { "name": "useFetch.ts", "type": "file", "size": 2400 },
+            { "name": "useLocalStorage.ts", "type": "file", "size": 960 }
+          ]
+        },
+        {
+          "name": "utils",
+          "type": "folder",
+          "children": [
+            { "name": "format.ts", "type": "file", "size": 640 },
+            { "name": "validators.ts", "type": "file", "size": 1280 },
+            { "name": "api.ts", "type": "file", "size": 5120 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "public",
+      "type": "folder",
+      "children": [
+        { "name": "favicon.ico", "type": "file", "size": 4286 },
+        { "name": "logo.svg", "type": "file", "size": 1024 },
+        {
+          "name": "images",
+          "type": "folder",
+          "children": [
+            { "name": "hero.png", "type": "file", "size": 204800 },
+            { "name": "avatar-placeholder.png", "type": "file", "size": 8192 }
+          ]
+        }
+      ]
+    },
+    { "name": "package.json", "type": "file", "size": 1280 },
+    { "name": "tsconfig.json", "type": "file", "size": 512 },
+    { "name": "vite.config.ts", "type": "file", "size": 768 },
+    { "name": ".env", "type": "file", "size": 128 },
+    { "name": "README.md", "type": "file", "size": 3200 }
+  ]
+}

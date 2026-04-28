@@ -1,0 +1,124 @@
+{
+  "name": "monorepo",
+  "type": "folder",
+  "children": [
+    {
+      "name": "packages",
+      "type": "folder",
+      "children": [
+        {
+          "name": "api",
+          "type": "folder",
+          "children": [
+            { "name": "package.json", "type": "file", "size": 960 },
+            {
+              "name": "src",
+              "type": "folder",
+              "children": [
+                { "name": "index.ts", "type": "file", "size": 512 },
+                {
+                  "name": "routes",
+                  "type": "folder",
+                  "children": [
+                    { "name": "users.ts", "type": "file", "size": 3072 },
+                    { "name": "auth.ts", "type": "file", "size": 4096 },
+                    { "name": "products.ts", "type": "file", "size": 5120 }
+                  ]
+                },
+                {
+                  "name": "middleware",
+                  "type": "folder",
+                  "children": [
+                    { "name": "authMiddleware.ts", "type": "file", "size": 2048 },
+                    { "name": "errorHandler.ts", "type": "file", "size": 1536 },
+                    { "name": "rateLimiter.ts", "type": "file", "size": 1024 }
+                  ]
+                },
+                {
+                  "name": "db",
+                  "type": "folder",
+                  "children": [
+                    { "name": "client.ts", "type": "file", "size": 768 },
+                    {
+                      "name": "migrations",
+                      "type": "folder",
+                      "children": [
+                        { "name": "001_create_users.sql", "type": "file", "size": 1024 },
+                        { "name": "002_create_products.sql", "type": "file", "size": 2048 },
+                        { "name": "003_add_indexes.sql", "type": "file", "size": 512 }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "web",
+          "type": "folder",
+          "children": [
+            { "name": "package.json", "type": "file", "size": 1280 },
+            {
+              "name": "src",
+              "type": "folder",
+              "children": [
+                { "name": "main.tsx", "type": "file", "size": 512 },
+                {
+                  "name": "features",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "name": "auth",
+                      "type": "folder",
+                      "children": [
+                        { "name": "LoginPage.tsx", "type": "file", "size": 6144 },
+                        { "name": "RegisterPage.tsx", "type": "file", "size": 5120 },
+                        { "name": "authSlice.ts", "type": "file", "size": 3072 }
+                      ]
+                    },
+                    {
+                      "name": "dashboard",
+                      "type": "folder",
+                      "children": [
+                        { "name": "DashboardPage.tsx", "type": "file", "size": 8192 },
+                        { "name": "widgets",
+                          "type": "folder",
+                          "children": [
+                            { "name": "StatsWidget.tsx", "type": "file", "size": 2048 },
+                            { "name": "ChartWidget.tsx", "type": "file", "size": 4096 },
+                            { "name": "ActivityFeed.tsx", "type": "file", "size": 3072 }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "shared",
+          "type": "folder",
+          "children": [
+            { "name": "package.json", "type": "file", "size": 640 },
+            {
+              "name": "src",
+              "type": "folder",
+              "children": [
+                { "name": "types.ts", "type": "file", "size": 4096 },
+                { "name": "constants.ts", "type": "file", "size": 1024 },
+                { "name": "utils.ts", "type": "file", "size": 2048 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    { "name": "package.json", "type": "file", "size": 1024 },
+    { "name": "turbo.json", "type": "file", "size": 512 },
+    { "name": "tsconfig.base.json", "type": "file", "size": 384 },
+    { "name": ".gitignore", "type": "file", "size": 256 }
+  ]
+}
